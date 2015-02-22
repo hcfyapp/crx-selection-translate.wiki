@@ -1,0 +1,1 @@
+捐助划词翻译项目：支付宝&PayPal：milk.lee@qq.com
