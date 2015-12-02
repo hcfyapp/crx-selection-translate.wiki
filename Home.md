@@ -8,6 +8,6 @@
 
  * 在[划词翻译论坛](https://groups.google.com/forum/?hl=zh-CN#!forum/selection-translator)向其他用户提问，我也会不定时的在论坛里解答一些问题
 
-如果你找到了一个 bug，或者想要我添加新的功能，请到[Chrome 网上商店](https://chrome.google.com/webstore/detail/ikhdkkncnoglghljlkmcimlnlhkeamad/support)告诉我。
+如果你找到了一个 bug，或者想要新的功能，请到 [Chrome 网上商店](https://chrome.google.com/webstore/detail/ikhdkkncnoglghljlkmcimlnlhkeamad/support)告诉我。
 
 如果你是一名开发者，欢迎你[贡献代码](https://github.com/lmk123/crx-selection-translate)！
