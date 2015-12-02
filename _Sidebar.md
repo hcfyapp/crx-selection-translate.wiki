@@ -4,4 +4,4 @@
 
 ![手机支付宝二维码](https://tfsimg.alipay.com/images/mobilecodec/T1o7pjXdXXXXXXXXXX)
 
-或者转账给我的支付宝及 Paypal 账号： milk.lee@qq.com
+或者转账给我的支付宝及 PayPal 账号： milk.lee@qq.com
