@@ -1,0 +1,1 @@
+**公告：Chrome 网上应用店在没有提前通知我的情况下把划词翻译删除了。[查看详情](https://github.com/lmk123/crx-selection-translate/issues/101)**
