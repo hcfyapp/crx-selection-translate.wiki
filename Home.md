@@ -5,4 +5,4 @@
  - [常见问题](https://github.com/lmk123/crx-selection-translate/wiki/常见问题)
  - [使用帮助](https://github.com/lmk123/crx-selection-translate/wiki/使用帮助)
 
-如果这些链接没有解决你的问题，你可以[向我提问](https://github.com/lmk123/crx-selection-translate/issues)。如果你不想注册一个 Github 账号，也可以[发邮件给我](mailto:me@limingkai.cn)。
+如果这些链接没有解决你的问题，你可以[向我提问](https://github.com/lmk123/crx-selection-translate/issues)。如果你不想注册一个 GitHub 账号，也可以[发邮件给我](mailto:me@limingkai.cn)。
